@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather UI</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+
+<body>
+    <main class="main-container">
+
+        <header class="input-container">
+            <input class="city-input" placeholder="Search City" type="text">
+            <button class="search-btn">
+                <span class="material-symbols-outlined">
+                    search
+                </span>
+            </button>
+        </header>
+
+        <section class="weather-info">
+            <div class="location-date-container">
+                <div class="location">
+                    <span class="material-symbols-outlined loactionIcon">
+                        location_on</span>
+                    <span class="country-txt">Sri Lanka</span>
+                    <span class="city-txt">Panadura</span>
+                </div>
+                <div h5 class="date">wed, 13, Aug</div>
+                <div class="Time" id="localTime">00:30 AM</div>
+            </div>
+            <div class="weather-icon">
+                <img src="assets/images/WhatsApp_Image_2025-08-12_at_16.34.02_a87a9e99-removebg-preview.png" alt="">
+                <div class="temp-container">
+                    <div class="temp">25°C</div>
+                    <div class="temp-txt">Stormy</div>
+                </div>
+            </div>
+            <div class="humidity-wind-container">
+            <div class="humidity">
+                <span class="material-symbols-outlined humiIcon">water_drop</span>
+                <span class="humidity-txt1">Humidity</span>
+                <span class="humidity-text2">82%</span>
+            </div>
+            <div class="wind">
+                <span class="material-symbols-outlined windIcon">air</span>
+                <span class="wind-txt1">Wind Speed</span>
+                <span class="wind-txt2">19 km/h</span>
+            </div>
+            </div>
+
+            <div class="info-container">
+                 <div class="info-item" id="cloud-cover">
+                  <span class="info-label">Cloud Cover</span>
+                  <span class="info-value">100%</span>
+                </div>
+              
+                <div class="info-item" id="uv-index">
+                  <span class="info-label">UV Index</span>
+                  <span class="info-value">1</span>
+                </div>
+              
+                <div class="info-item" id="pressure">
+                  <span class="info-label">Pressure</span>
+                  <span class="info-value">1009 hPa</span>
+                </div>
+              
+                <div class="info-item" id="visibility">
+                  <span class="info-label">Visibility</span>
+                  <span class="info-value">09 km</span>
+                </div>
+            </div>
+
+            <div class="forecastItemsPack">
+
+                <div class="forecastItem">
+                    <h5 class="forcastDate">14 Aug</h5>
+                    <img src="assets/images/WhatsApp_Image_2025-08-12_at_16.34.02_a87a9e99-removebg-preview.png" alt="pic">
+                    <h5 class="forcastTemp"> 27 °C</h5>
+                </div>
+                <div class="forecastItem">
+                    <h5 class="forcastDate">15 Aug</h5>
+                    <img src="assets/images/rain-removebg-preview.png" alt="pic">
+                    <h5 class="forcastTemp"> 26 °C</h5>
+                </div>
+                <div class="forecastItem">
+                    <h5 class="forcastDate">16 Aug</h5>
+                    <img src="assets/images/rain-removebg-preview.png" alt="pic">
+                    <h5 class="forcastTemp"> 26 °C</h5>
+                </div>
+                <div class="forecastItem">
+                    <h5 class="forcastDate">17 Aug</h5>
+                    <img src="assets/images/sunandrain-removebg-preview.png" alt="pic">
+                    <h5 class="forcastTemp"> 28 °C</h5>
+                </div>
+                <div class="forecastItem">
+                    <h5 class="forcastDate">18 Aug</h5>
+                    <img src="assets/images/WhatsApp_Image_2025-08-12_at_16.34.02_a87a9e99-removebg-preview.png" alt="pic">
+                    <h5 class="forcastTemp"> 26 °C</h5>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
